@@ -2,8 +2,8 @@ function getElementWidth(content, padding, border) {
   const contentWidth = parseFloat(content);
   const paddingWidth = parseFloat(padding);
   const borderWidth = parseFloat(border);
-  const totalWidth = content + padding * 2 + border * 2;
-  return `${totalWidth}px`;
+  const totalWidth = contentWidth + paddingWidth * 2 + borderWidth * 2;
+  return totalWidth;
 }
 
 console.log(getElementWidth("50px", "8px", "4px")); 
